@@ -5,11 +5,15 @@ function tambahPemasukan(keterangan, jumlah) {
 }
 
 function tambahPengeluaran(keterangan, jumlah) {
-  // TODO: diisi di branch feature-pengeluaran
+  if (!(jumlah > 0)) throw new Error("Jumlah harus lebih dari 0");
+  transaksi.push({ jenis: "keluar", keterangan, jumlah, tanggal: new Date().toISOString() });
 }
 
 function hitungSaldo(saldoAwal) {
-  return saldoAwal;
+  const keluar = transaksi
+    .filter(t => t.jenis === "keluar")
+    .reduce((a, t) => a + t.jumlah, 0);
+  return saldoAwal - keluar;
 }
 
 function getTransaksi() {
