@@ -1,7 +1,8 @@
 let transaksi = [];
 
 function tambahPemasukan(keterangan, jumlah) {
-  // TODO: diisi di branch feature-pemasukan
+  if (!(jumlah > 0)) throw new Error("Jumlah harus lebih dari 0");
+  transaksi.push({ jenis: "masuk", keterangan, jumlah, tanggal: new Date().toISOString() });
 }
 
 function tambahPengeluaran(keterangan, jumlah) {
