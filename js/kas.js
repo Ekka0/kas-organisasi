@@ -17,7 +17,7 @@ function hitungSaldo(saldoAwal) {
   const keluar = transaksi
     .filter(t => t.jenis === "keluar")
     .reduce((a, t) => a + t.jumlah, 0);
-  return saldoAwal + masuk - keluar;
+  return saldoAwal + masuk;
 }
 
 function getTransaksi() {
