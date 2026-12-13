@@ -16,7 +16,22 @@
   </header>
 
   <main class="wrap">
-    <!-- SECTION-LAPORAN -->
+    <section class="summary">
+  <div class="stat"><span>Saldo Awal</span><b id="lap-awal"></b></div>
+  <div class="stat masuk"><span>Total Pemasukan</span><b id="lap-masuk"></b></div>
+  <div class="stat keluar"><span>Total Pengeluaran</span><b id="lap-keluar"></b></div>
+  <div class="stat total"><span>Saldo Akhir</span><b id="lap-akhir"></b></div>
+</section>
+
+<section class="card">
+  <h2>Riwayat Transaksi</h2>
+  <table>
+    <thead>
+      <tr><th>Tanggal</th><th>Jenis</th><th>Keterangan</th><th class="angka">Jumlah</th></tr>
+    </thead>
+    <tbody id="lap-daftar"></tbody>
+  </table>
+</section>
 
     <div class="grid">
       <section class="card card-masuk">
@@ -31,7 +46,7 @@
   <label>Keterangan<input id="keluar-ket" placeholder="Contoh: Beli ATK"></label>
   <label>Jumlah (Rp)<input id="keluar-jml" type="number" min="1" placeholder="30000"></label>
   <button class="btn btn-keluar" onclick="aksiPengeluaran()">Tambah Pengeluaran</button>
-</section>>
+</section>
     </div>
   </main>
 
@@ -43,6 +58,6 @@
 
   <script src="js/ui-pengeluaran.js"></script>
 
-  <!-- SCRIPT-LAPORAN -->
+  <script src="js/ui-laporan.js"></script>
 </body>
 </html>
